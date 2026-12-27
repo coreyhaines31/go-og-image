@@ -189,7 +189,7 @@ func TestTextThatCannotFitIsReportedAsTruncated(t *testing.T) {
 // TestMatchesBloodPixels draws the card from blood-og-image's golden fixture and checks that
 // every pixel matches the PNG the Blood version wrote.
 func TestMatchesBloodPixels(t *testing.T) {
-	want, err := os.ReadFile("testdata/blood-launch-week.png")
+	want, err := os.ReadFile("testdata/launch-week.png")
 	if err != nil {
 		t.Fatal(err)
 	}
